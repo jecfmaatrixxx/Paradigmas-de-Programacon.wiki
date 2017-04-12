@@ -8,4 +8,4 @@ Vaya a la página de descarga del manual. "https://www.java.com/es/download/manu
 * Seleccione la ubicación de la carpeta y guarde el archivo en el sistema local. 
 * Sugerencia: guarde el archivo en una ubicación conocida de su equipo; por ejemplo, en el escritorio.
 
-Imagen
+![](http://s2.subirimagenes.com/imagen/previo/thump_97215401.png)
