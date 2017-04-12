@@ -1,0 +1,2 @@
+Descarguemos desde python.org/releases la versión ‘Windows X86-64 MSI Installer’ 
+(Última versión estable de Python para Windows hasta la fecha). Una vez descargado, hacemos doble-click en el instalador y aceptamos todas la condiciones del instalador, no hay que preocuparnos por configuraciones avanzadas, el instalador es sencillo de usar. Una vez finalizada la instalación, ya deberíamos tener Python corriendo en nuestro sistema.
