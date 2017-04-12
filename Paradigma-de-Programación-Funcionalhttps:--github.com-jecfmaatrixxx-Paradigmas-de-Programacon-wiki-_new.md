@@ -6,10 +6,16 @@ Paradigma de programación basada en la utilización de funciones aritméticas q
 * recursividad, parámetros acumuladores, CPS, Mónadas.
 * Familia LISP (Common-Lisp, Scheme):
      `Basados en s-expresiones.`
+
      `Tipado débil.`
+
      `Meta-programación`
+
 * Familia ML (Miranda, Haskell, Scala):
    ` Sistema estricto de tipos (tipado algebraico)`
+
     `Concordancia de patrones.`
+
     `Transparencia referencial`
+
     `Evaluación perezosa (estruct. de datos infinitas)`
