@@ -1,0 +1,9 @@
+1. Ve a Equipo y, debajo de la barra de menús, haz click en Propiedades de sistema.
+1. Ahora ve a Configuración avanzada del sistema, a la izquierda.
+1. Te saldrá una ventana como la de la siguiente imagen. Ve al botón Variables de entorno... y haz click sobre él.
+1. En la siguiente ventana que te aparece, busca en la parte de abajo Path. Selecciona la línea y luego haz click en "Editar" (o haz doble click en la fila de Path).
+1. En la siguiente ventana, lo que tenemos que hacer es escribir un par de cosas en el cuadro de abajo, el que dice Valor de la variable. En este cuadro aparecen las rutas de todos los programas que tenemos instalados. Por eso, no tiene por qué aparecer lo mismo en la imagen de abajo que en tu ordenador. Eso solo significa que probablemente el último programa que yo instalé fue Calibre ;)
+1. Tienes que ir al final del texto de ese cuadro y pegar ";" seguido de la ruta de la carpeta en que hayas instalado Python. Esto es importante: puede que también sea "D:\Programas\Python\", pero no tiene por qué.
+1. Tienes que averiguar dónde instalaste Python. Para ello, cuando estés en la carpeta correcta, puedes copiar la ruta con el siguiente truco: haz click en la barra superior (donde puedes navegar hacia carpetas anteriores) sobre la parte vacía. Así seleccionarás la ruta de esa carpeta.
+1. Ahora solo tienes que copiar y pegar ese texto al final del cuadro Valor de la variable, que vimos antes (recuerda, seguido de un punto y coma -;-).
+1. Y el último paso es que vuelvas a pegar, detrás de otro punto y coma, esa misma ruta que tienes copiada en el portapapeles más el texto "\Scripts", como se ve en la imagen.
