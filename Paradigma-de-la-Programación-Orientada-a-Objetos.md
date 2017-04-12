@@ -1,0 +1,1 @@
+Es quizás el paradigma de programación más utilizado y el que mas éxito tiene a día de hoy. Gracias a que es un paradigma que se acerca al mundo real y nos permite aumentar la comprensibilidad de los problemas. Este paradigma de programación lo soportan lenguajes como ‘C++’, ‘Java’ y ‘C#’.
