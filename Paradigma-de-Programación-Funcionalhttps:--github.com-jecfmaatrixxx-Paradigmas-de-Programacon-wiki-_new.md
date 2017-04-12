@@ -2,9 +2,9 @@ Paradigma de programación basada en la utilización de funciones aritméticas q
 
 * Basado en los modelos de cómputo cálculo lambda (Lisp, Scheme) y lógica combinatoria (familia ML, Haskell)
 * Las funciones son elementos de primer orden
-* Evaluación por reducción funcional. Técnicas:
-* recursividad, parámetros acumuladores, CPS, Mónadas.
+* Evaluación por reducción funcional. Técnicas: recursividad, parámetros acumuladores, CPS, Mónadas.
 * Familia LISP (Common-Lisp, Scheme):
+
      `Basados en s-expresiones.`
 
      `Tipado débil.`
@@ -12,6 +12,7 @@ Paradigma de programación basada en la utilización de funciones aritméticas q
      `Meta-programación`
 
 * Familia ML (Miranda, Haskell, Scala):
+
    ` Sistema estricto de tipos (tipado algebraico)`
 
     `Concordancia de patrones.`
